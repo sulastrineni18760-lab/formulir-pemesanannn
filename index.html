@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Reservasi Wisata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Form Reservasi Wisata</h2>
+
+    <form id="reservasiForm">
+
+        <!-- Hidden -->
+        <input type="hidden" value="WISATA2026">
+
+        <!-- Nama -->
+        <label>Nama Lengkap</label>
+        <input type="text" required>
+
+        <!-- PIN -->
+        <label>PIN 6 Digit</label>
+        <input type="password" pattern="[0-9]{6}" maxlength="6" required>
+
+        <!-- Lokasi -->
+        <label>Lokasi Penjemputan</label>
+        <select required>
+            <option value="">Pilih Lokasi</option>
+            <option>Bandung</option>
+            <option>Jakarta</option>
+            <option>Pandeglang</option>
+        </select>
+
+        <!-- Search -->
+        <label>Cari Destinasi</label>
+        <input type="search" placeholder="Contoh: Labuan Bajo">
+
+        <!-- Date -->
+        <label>Tanggal Berangkat</label>
+        <input type="date" required>
+
+        <!-- Time -->
+        <label>Jam Kumpul</label>
+        <input type="time" required>
+
+        <!-- Number -->
+        <label>Jumlah Peserta</label>
+        <input type="number" min="1" max="20" required>
+
+        <!-- URL -->
+        <label>Link Media Sosial</label>
+        <input type="url">
+
+        <!-- Color -->
+        <label>Warna Kaos</label>
+        <input type="color">
+
+        <!-- Radio -->
+        <label>Metode Pembayaran</label>
+        <div class="opsi">
+            <input type="radio" name="bayar"> Full Payment
+            <input type="radio" name="bayar"> DP 50%
+        </div>
+
+        <!-- Checkbox -->
+        <label>Fasilitas Ekstra</label>
+        <div class="opsi">
+            <input type="checkbox"> Asuransi
+            <input type="checkbox"> Kamera
+            <input type="checkbox"> Makan Malam
+        </div>
+
+        <!-- File -->
+        <label>Upload KTP / Paspor</label>
+        <input type="file" required>
+
+        <!-- Button -->
+        <button type="submit">Kirim</button>
+
+    </form>
+
+    <p id="pesan"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
